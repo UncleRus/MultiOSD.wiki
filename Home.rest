@@ -1,0 +1,8 @@
+#############################
+Welcome to the MultiOSD wiki!
+#############################
+
+.. toctree::
+   :maxdepth: 2
+
+   SomePage
