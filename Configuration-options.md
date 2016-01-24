@@ -323,7 +323,7 @@ Type     | Size
 bool     | 1 byte
 
 
-## MAVLink module setitngs
+## MAVLink module settings
 
 ### MLBR
 
