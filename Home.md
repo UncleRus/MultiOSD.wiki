@@ -2,7 +2,7 @@
 
 Yet another MinimOSD firmware with configurable screens layout.
 
-![Screenshot](../../doc/source/img/screenshot.png)
+![Screenshot](../doc/source/img/screenshot.png)
 
 * switching between screens
 * configuration console
