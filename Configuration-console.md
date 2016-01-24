@@ -65,7 +65,7 @@ Reboot MinimOSD.
 
 ### opt
 
-Read and write [options](../Configuration-options).
+Read and write [options](Configuration-options).
 
 #### opt l
 
