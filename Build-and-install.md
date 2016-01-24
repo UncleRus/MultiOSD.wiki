@@ -4,7 +4,7 @@
 
 1. Prepare your system:
 
-        # apt-get install gcc-avr avr-libc
+        # apt-get install build-essential gcc-avr avr-libc
 
 2. Clone repo:
 
