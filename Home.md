@@ -2,7 +2,7 @@
 
 Yet another MinimOSD firmware with configurable screens layout.
 
-![Screenshot](../master/doc/source/img/screenshot.png)
+![Screenshot](https://raw.githubusercontent.com/UncleRus/MultiOSD/master/doc/source/img/screenshot.png)
 
 * switching between screens
 * configuration console
