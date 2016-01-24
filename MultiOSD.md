@@ -1,1 +1,0 @@
-Yet another MinimOSD firmware with configurable screens layout.
