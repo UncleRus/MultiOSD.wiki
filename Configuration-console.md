@@ -4,20 +4,27 @@ MultiOSD offers the low-level configuration console. To use it you'll need
 terminal software and serial port (it can be any USB-UART connector, like FTDI
 or Prolific pl2303).
 
-1. Run your terminal software.
-2. Connect MultiOSD to the serial port.
-3. Open the port with baudrate **57600**.
-4. Press reset button on MultiOSD.
-5. Wait for message **`READY`**.
-6. Type **`config`** and press `Enter`. Entered characters will not be displayed.
-   If you were mistaken you'll see **`BOOT`** message. Just press reset and
-   try again.
-7. After that you'll see the command prompt
+* Run your terminal software.
+* Connect MultiOSD to the serial port.
+* Open the port with baudrate **57600**.
+* Press reset button on MultiOSD.
+* Wait for message **`READY`**.
+* Type **`config`** and press `Enter`. Entered characters will not be displayed.
+  If you were mistaken you'll see **`BOOT`** message. Just press reset and
+  try again.
+
+_**OR**_
+
+* Use the tool: 
+
+       python tools/console.py -p /dev/ttyUSB0 --timeout 10
+
+* After that you'll see the command prompt
 
         MultiOSD v0.12
         osd#
 
-8. Type **`help`** to see commands.
+* Type **`help`** to see commands.
 
 ## Console commands
 
