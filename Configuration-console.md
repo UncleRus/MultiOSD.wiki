@@ -17,7 +17,11 @@ _**OR**_
 
 * Use the tool: 
 
-       python tools/console.py -p /dev/ttyUSB0 --timeout 10
+        python tools/console.py -p <port> --timeout <seconds>
+   
+   For example:
+
+        python tools/console.py -p /dev/ttyUSB0 --timeout 10
 
 * After that you'll see the command prompt
 
