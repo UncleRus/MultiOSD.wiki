@@ -300,7 +300,7 @@ Value | Baudrate
 
 UAVTalk version release.
 
-**Incorrect value of this parameters may cause variuos bugs!**
+**Please pay attention to this parameter! Most of the glitches or freezes caused by incorrect UTREL value.**
 
 Type     | Size
 -------- | --------
