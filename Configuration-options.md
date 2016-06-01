@@ -312,6 +312,7 @@ Value | Firmware   | Version
  1    | OpenPilot  | 15.05.02
  2    | LibrePilot | 15.09
  3    | TauLabs    | 20151123
+ 4    | LibrePilot | Next
 
 ### UTIHC
 
