@@ -81,7 +81,7 @@ uint8    | 1 byte
 
 ### SWITCH
 
-Way to switch between screens. Switching between screens works when `SCREENS` > 1.
+How to switch between screens. Switching between screens works when `SCREENS` > 1.
 
 Type     | Size
 -------- | --------
