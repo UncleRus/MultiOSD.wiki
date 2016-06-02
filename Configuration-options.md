@@ -317,7 +317,7 @@ Value | Firmware   | Version
 ### UTIHC
 
 Calculate home position internally if 1. Useful with CC3D/Atom.
-If 0, home position will be taken from the flight controller.
+If 0, flight controller defines home position.
 
 Type     | Size
 -------- | --------
