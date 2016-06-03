@@ -171,11 +171,19 @@ Type     | Size
 -------- | --------
 bool     | 1 byte
 
-### ABVMUL
+### ABV1MUL
 
-Voltage multiplier = Umax / `ADCUREF`.
+Voltage multiplier = Umax / `ADCUREF` for flight battery.
 
-For example, Umax = 16.8V, `ADCUREF` = 5.1V, `ABVMUL` = 16.8 / 5.1 = 3.294
+For example, Umax = 16.8V, `ADCUREF` = 5.1V, `ABV1MUL` = 16.8 / 5.1 = 3.294
+
+Type     | Size
+-------- | --------
+float    | 4 bytes
+
+### ABV2MUL
+
+Voltage multiplier = Umax / `ADCUREF` for secondary battery.
 
 Type     | Size
 -------- | --------
@@ -191,9 +199,29 @@ Type     | Size
 -------- | --------
 float    | 4 bytes
 
-### ABVCH
+### ABV1CH
 
-ATmega328p ADC channel for voltage sensor.
+ATmega328p ADC channel for voltage sensor of the flight battery.
+
+Type     | Size
+-------- | --------
+enum     | 1 byte 
+
+Value | ADC Channel | ATMega pin
+----- | ----------- | ----------
+ 0    | 0           | 23
+ 1    | 1           | 24
+ 2    | 2           | 25
+ 3    | 3           | 26
+ 4    | 4           | 27
+ 5    | 5           | 28
+ 6    | 6           | 19
+ 7    | 7           | 22
+
+
+### ABV2CH
+
+ATmega328p ADC channel for voltage sensor of the secondary battery.
 
 Type     | Size
 -------- | --------
