@@ -200,8 +200,8 @@ Edit screen panel.
 Remove panel from the screen layout.
 
 *Usage:* `scr r <screen> <panel #>`
-   - `screen`` - screen number, 0..7
-   - `panel #`` - panel index in screen layout
+   - `screen` - screen number, 0..7
+   - `panel #` - panel index in screen layout
 
 *Example*
 
